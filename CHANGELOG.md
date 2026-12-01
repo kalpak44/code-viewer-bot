@@ -4,6 +4,10 @@ All notable changes to the "code-viewer-bot" extension will be documented in thi
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.1.33]
+
+- dev dependency bumps: eslint 10.16.0 (#130) and cross-spawn 7.1.2 (#131)
+
 ## [0.1.32]
 
 - merged five dependabot patch dev-dependency bumps (#124 #125 #126 #127 #129)
