@@ -4,6 +4,10 @@ All notable changes to the "code-viewer-bot" extension will be documented in thi
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.1.35]
+
+- patch-level Babel dev dependency updates
+
 ## [0.1.34]
 
 - merged patch bump of dev transitive caniuse-lite via #132
