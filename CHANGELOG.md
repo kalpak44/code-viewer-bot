@@ -4,6 +4,10 @@ All notable changes to the "code-viewer-bot" extension will be documented in thi
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.1.47]
+
+- Dependency updates: #173
+
 ## [0.1.46]
 
 - merged prettier 3.10.2 to 3.10.3 dependency patch update
