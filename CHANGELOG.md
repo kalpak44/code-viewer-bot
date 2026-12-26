@@ -4,6 +4,10 @@ All notable changes to the "code-viewer-bot" extension will be documented in thi
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [0.1.55]
+
+- Dependency updates: #183
+
 ## [0.1.54]
 
 - Dependency updates: #182
